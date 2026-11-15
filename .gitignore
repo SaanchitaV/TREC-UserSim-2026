@@ -1,0 +1,18 @@
+# credentials and local config
+.env
+*.env
+
+# the organisers' baseline, cloned by scripts/setup_baseline.sh
+trec-usersim-baseline/
+
+# track data and anything derived from it
+final_dataset_curation_v1.json
+human_acts.json
+human_act_distribution.json
+runs/
+*.jsonl
+*.log
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

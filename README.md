@@ -7,7 +7,7 @@ Code for my submission to the [TREC 2026](https://trec.nist.gov/) User Simulatio
 
 The system and its results are described in the notebook paper:
 
-> Saanchita Vinodkumar Iyer. *Act One, and Scene: What a Stopping Rule Did to a Simulated User.* TREC 2026 notebook paper, User Simulation track.
+> Saanchita Vinodkumar Iyer. *Act One, and Scene: What a Stopping Rule Did to a Simulated User.* TREC 2026 notebook paper, User Simulation track. [PDF](paper/Act_One_and_Scene_TREC2026_UserSim_notebook.pdf)
 
 ## How the simulator works
 
